@@ -1,7 +1,8 @@
 function App() {
   return (
     <div>
-      <h1>Welcome to Student Portal</h1>
+      <h1>Event Calendar Module</h1>
+      <p>Students can view upcoming events here.</p>
     </div>
   );
 }
